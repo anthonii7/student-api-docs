@@ -47,5 +47,10 @@ app.include_router(students.router)
 
 @app.get("/", tags=["Health"], summary="Check the API is running")
 def root():
-    """Returns the app name and where to find the docs."""
+    """
+    Quick health check.
+
+    - Returns the app name
+    - Points you to `/docs`
+    """
     return {"app": "Student Records API", "docs": "/docs"}
